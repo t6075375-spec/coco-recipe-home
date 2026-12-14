@@ -7,8 +7,8 @@ import { join } from "node:path";
 
 // Bright citrus on top, rose and jasmine in the heart,
 // clean patchouli-musk underneath: the public notes,
-// rebuilt as a beginner-friendly home blend
-// with ordinary equipment and a 10-day maceration.
+// rebuilt as a beginner-friendly home blend with
+// ordinary equipment and a ten-day maceration.
 const LINE =
   "Morning in Paris, inspired by Coco Mademoiselle (an " +
   "original home blend). In a 10 ml vial: 4 drops Sicilian " +
